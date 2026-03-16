@@ -11,7 +11,8 @@ pipeline {
 
         stage('Install pytest') {
             steps {
-                sh 'pip3 install pytest'
+                sh 'sudo apt update'
+                sh 'sudo apt install -y python3-pytest'
             }
         }
 
