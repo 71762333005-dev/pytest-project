@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/71762333005-dev/pytest-project.git'
+                git branch: 'main', url: 'https://github.com/71762333005-dev/pytest-project.git'
             }
         }
 
