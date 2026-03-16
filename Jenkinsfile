@@ -9,13 +9,6 @@ pipeline {
             }
         }
 
-        stage('Install pytest') {
-            steps {
-                sh 'sudo apt update'
-                sh 'sudo apt install -y python3-pytest'
-            }
-        }
-
         stage('Run Tests') {
             steps {
                 sh 'pytest -v'
